@@ -1,0 +1,21 @@
+{
+  "name": "teen-quote",
+  "version": "1.0.0",
+  "description": "A voice caller that phones local shops for quotes in Hindi or Marathi and texts back a comparison",
+  "main": "src/server.js",
+  "directories": {
+    "example": "examples",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "node src/server.js",
+    "dial": "node src/dial.js",
+    "demo": "node scripts/demo.mjs > demo/transcript.txt && cat demo/transcript.txt"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.23.2"
+  }
+}

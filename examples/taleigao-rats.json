@@ -1,0 +1,42 @@
+{
+  "title": "Rats in the veranda, Taleigao",
+  "place": { "hi": "ताळगाव", "mr": "ताळगाव", "en": "Taleigao" },
+  "task": {
+    "hi": "चूहे भगाने",
+    "mr": "उंदीर घालवण्याचं",
+    "en": "getting rid of rats in a ground-floor veranda"
+  },
+  "notify": "+910000000000",
+  "vendors": [
+    {
+      "id": "v1",
+      "name": "Shop A (pest control, Taleigao)",
+      "phone": "+910000000001",
+      "lang": "hi-IN"
+    },
+    {
+      "id": "v2",
+      "name": "Shop B (pest control, Panjim)",
+      "phone": "+910000000002",
+      "lang": "hi-IN"
+    },
+    {
+      "id": "v3",
+      "name": "Shop C (pest control, Porvorim)",
+      "phone": "+910000000003",
+      "lang": "mr-IN"
+    },
+    {
+      "id": "v4",
+      "name": "Shop D (pest control, Margao)",
+      "phone": "+910000000004",
+      "lang": "hi-IN"
+    },
+    {
+      "id": "v5",
+      "name": "Shop E (pest control, Mapusa)",
+      "phone": "+910000000005",
+      "lang": "en-IN"
+    }
+  ]
+}
